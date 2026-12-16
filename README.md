@@ -1,4 +1,7 @@
 # Cruisin
+
+CRUISIN DEVELOPMENT ENDED - REPLACEMENT IS THE VYJEZD APP - 
+
 Cruisin is a lightweight Android utility designed for couples, families, and roommates sharing a single vehicle. Running silently in the background, it requires zero manual input: tracking starts the moment your phone connects to the car's Bluetooth and ends automatically when the engine is turned off. Cruisin syncs trip telemetry (duration, distance, average speed) and the vehicle’s live parked location across all shared drivers in real time.
 
 Hands-Free Drive Detection: Auto-starts and finishes tracking via native Bluetooth triggers.
